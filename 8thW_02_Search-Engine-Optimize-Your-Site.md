@@ -6,5 +6,7 @@
 
 ## Requirements:
 
-### 1)Write (DO NOT Copy & Paste) a better Search Engine Optimized title tag within your functions.php file and call it within your header.php file. (Make sure that you fill in your Site Title & Tagline.)
-### 2)Enable excerpts for pages in your functions.php file and populate your meta description tag using the Get The Excerpt function within your header.php file. (Make sure you fill out ALL of your Page’s Excerpt fields.)
+### 1)Write (DO NOT Copy & Paste) a better Search Engine Optimized title tag within your functions.php file and call it within your header.php file. 
+#### (Make sure that you fill in your Site Title & Tagline.)
+### 2)Enable excerpts for pages in your functions.php file and populate your meta description tag using the Get The Excerpt function within your header.php file. 
+#### (Make sure you fill out ALL of your Page’s Excerpt fields.)
