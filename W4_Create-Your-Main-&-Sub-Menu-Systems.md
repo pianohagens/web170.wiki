@@ -26,5 +26,5 @@
 
 ### You will need to create a “Main” menu system that is representative of these pages and their hierarchy.
 
-Resource: [See Also:x HTML Lorem Ipsum |]( html-ipsum.com)
+Resource: [https://www.webpagefx.com/web-design/html-ipsum/]( https://www.webpagefx.com/web-design/html-ipsum/)
 
