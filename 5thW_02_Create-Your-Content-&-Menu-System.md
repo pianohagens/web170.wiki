@@ -11,5 +11,5 @@
 #### 4) to get the destination (child) pages for each gateway (parent) page and using the 
 ## wp_list_categories() function 
 #### to display blog categories using some conditional tags like the 
-##**** is_page() function.
+## ** is_page() ** function.
 
