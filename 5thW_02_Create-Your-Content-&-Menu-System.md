@@ -4,7 +4,7 @@
 #### 1) Register your navigational menus using the 
 ## register_nav_menus() function.
 #### 2) Create your Main Menu system for your pages using the the and style it how you see fit.
-**## 12**
+** ## 12 **
 ## wp_nav_menu() function
 
 #### 3) Create your Sub Menu system in your sidebar (or where ever) using the 
