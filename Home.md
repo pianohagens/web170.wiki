@@ -1,13 +1,13 @@
-# WEB170 » Assignments
+## WEB170 » Assignments
 
 
-## Week One : Installing WordPress to Your Server
+### Week One : Installing WordPress to Your Server
 
-## Week Two: Setting Up & Customizing WordPress Options, Installing and Using a Pre-Developed WordPress Theme, Installing & Using Plugins for WordPress
-### Due: Choose Your Project Site & Install & Set Up WordPress
+### Week Two: Setting Up & Customizing WordPress Options, Installing and Using a Pre-Developed WordPress Theme, Installing & Using Plugins for WordPress
+#### Due: Choose Your Project Site & Install & Set Up WordPress
 
-## Week Three: Creating Content with WordPress, Editing & Formatting Text in WordPress, Uploading & Using Images in WordPress, Creating Navigation & Menus in WordPress
-### Due: Create Your Template Files
+### Week Three: Creating Content with WordPress, Editing & Formatting Text in WordPress, Uploading & Using Images in WordPress, Creating Navigation & Menus in WordPress
+#### Due: Create Your Template Files
 
 ## Week Four : Anatomy of a WordPress Theme, Creating a WordPress Theme From a Template, Creating a Navigation & Menu System for a WordPress Theme
 ### Due: Create Your Content & Menu System
