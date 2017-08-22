@@ -10,7 +10,7 @@
 
 ## Week 3: 
 #### Creating Content with WordPress, Editing & Formatting Text in WordPress, Uploading & Using Images in WordPress, Creating Navigation & Menus in WordPress
-### Due: Create Your Template Files
+### Due: Create Your (html) Template Files
 
 ## Week 4: 
 #### Anatomy of a WordPress Theme, Creating a WordPress Theme From a Template, Creating a Navigation & Menu System for a WordPress Theme
