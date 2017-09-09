@@ -1,7 +1,7 @@
 ## WEB170 » Assignments.
 
 ## Assignments:
-### 01) Choose Your Project Site > 
+### 01) Choose Your Project Site > `v`
 ### 02) Install & Set Up WordPress
 ### 03) Create Your Template Files
 ### 04) Create Your Content & Menu System
