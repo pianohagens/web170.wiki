@@ -1,13 +1,13 @@
 ## WEB170 » Assignments.
 
 ## Assignments:
-### 01) Choose Your Project Site > `v`
-### 02) Install & Set Up WordPress
-### 03) Create Your Template Files
-### 04) Create Your Content & Menu System
-### 05) Create Your Theme from Your Template
-### 06) Create Your Main & Sub Menu Systems
-### 07) Create The Template Files for Your Theme
+### 01) Choose Your Project Site ````
+### 02) Install & Set Up WordPress ````
+### 03) Create Your Template Files ````
+### 04) Create Your Content & Menu System ````
+### 05) Create Your Theme from Your Template ````
+### 06) Create Your Main & Sub Menu Systems ````
+### 07) Create The Template Files for Your Theme ````
 ### 08) Create a Static Home Page with Multiple Loops for Your Site
 ### 09) Creating a Custom Posts Feed with Featured Images for Your Site
 ### 10) Create a Pull-Quote for Your Site Using Custom Fields
