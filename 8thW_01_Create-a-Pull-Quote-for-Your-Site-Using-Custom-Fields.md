@@ -13,5 +13,7 @@
 #### 3) click add custom field.
 
 ### 4)In your sidebar.php file, use an “if” statement to ask is the key exists using the Get Post Meta function.
+
+![if-statment](https://github.com/pianohagens/web170/blob/master/custom-fields-if-statment.png)
 ### 5)Write the markup to display your quote and place the value of custom filed’s key in an element.
 ### 6)Give your quote a bit of style to make it look nice.
