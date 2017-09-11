@@ -9,7 +9,7 @@
 ### 06) Create Your Main & Sub Menu Systems ````
 ### 07) Create The Template Files for Your Theme ````
 ### 08) Create a Static Home Page with Multiple Loops for Your Site
-### 09) Creating a Custom Posts Feed with Featured Images for Your Site
+### 09) Creating a Custom Posts Feed with Featured Images for Your Site > 
 ### 10) Create a Pull-Quote for Your Site Using Custom Fields > 
 ### 11) Add a Widget to Your Site in Your Sidebar > 
 ### 12) Search Engine Optimize Your Site
